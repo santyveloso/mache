@@ -1,0 +1,20 @@
+<!-- mache:library {"name": "Sign in", "width": 1280, "height": 800, "background": "#ffffff"} -->
+<style>
+.lb-signin{min-height:800px;display:grid;place-items:center;background:var(--surface-muted,#f5f4f0);font-family:var(--font-sans,system-ui);color:var(--ink,#161614)}
+.lb-signin__card{width:380px;padding:36px;border-radius:var(--radius-lg,20px);background:var(--surface,#fff);box-shadow:0 20px 60px rgba(0,0,0,.08)}
+.lb-signin h1{font-size:24px;margin:0 0 6px}
+.lb-signin p{margin:0 0 24px;color:var(--ink-muted,#66655e);font-size:14px}
+.lb-signin label{display:block;font-size:13px;font-weight:500;margin:14px 0 6px}
+.lb-signin input{width:100%;font:15px var(--font-sans,system-ui);padding:12px 14px;border-radius:var(--radius-md,12px);border:1px solid var(--border,rgba(0,0,0,.12))}
+.lb-signin button{width:100%;margin-top:22px;font:500 15px var(--font-sans,system-ui);padding:13px;border:0;border-radius:999px;background:var(--ink,#161614);color:var(--surface,#fff)}
+.lb-signin small{display:block;text-align:center;margin-top:16px;color:var(--ink-muted,#66655e)}
+</style>
+<main class="lb-signin" data-name="Sign in">
+  <div class="lb-signin__card">
+    <h1>Welcome back</h1><p>Sign in to continue to your workspace.</p>
+    <label>Email</label><input type="email" placeholder="you@company.com">
+    <label>Password</label><input type="password" placeholder="••••••••">
+    <button>Sign in</button>
+    <small>No account? Create one</small>
+  </div>
+</main>

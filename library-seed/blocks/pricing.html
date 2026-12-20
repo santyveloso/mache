@@ -1,0 +1,21 @@
+<!-- mache:library {"name": "Pricing cards", "width": 1200, "height": 560, "background": "#ffffff"} -->
+<style>
+.lb-pricing{padding:72px 48px;font-family:var(--font-sans,system-ui);color:var(--ink,#161614);text-align:center}
+.lb-pricing h2{font-size:36px;letter-spacing:-.02em;margin:0 0 40px}
+.lb-pricing__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}
+.lb-plan{padding:28px;border-radius:var(--radius-lg,20px);border:1px solid var(--border,rgba(0,0,0,.1))}
+.lb-plan--hot{background:var(--ink,#161614);color:var(--surface,#fff);border-color:transparent}
+.lb-plan__name{font-size:13px;text-transform:uppercase;letter-spacing:.08em;opacity:.7}
+.lb-plan__price{font-size:40px;font-weight:700;margin:12px 0 18px}
+.lb-plan ul{list-style:none;padding:0;margin:0 0 24px;font-size:14px;line-height:2}
+.lb-plan button{width:100%;font:500 14px var(--font-sans,system-ui);padding:12px;border-radius:999px;border:1px solid var(--border,rgba(0,0,0,.15));background:transparent;color:inherit}
+.lb-plan--hot button{background:var(--accent,#d94e28);border-color:transparent;color:#fff}
+</style>
+<section class="lb-pricing" data-name="Pricing cards">
+  <h2>Simple pricing</h2>
+  <div class="lb-pricing__grid">
+    <div class="lb-plan"><div class="lb-plan__name">Starter</div><div class="lb-plan__price">$0</div><ul><li>1 project</li><li>Community support</li><li>Export HTML</li></ul><button>Start free</button></div>
+    <div class="lb-plan lb-plan--hot"><div class="lb-plan__name">Pro</div><div class="lb-plan__price">$19</div><ul><li>Unlimited projects</li><li>AI generation</li><li>Priority support</li></ul><button>Go Pro</button></div>
+    <div class="lb-plan"><div class="lb-plan__name">Team</div><div class="lb-plan__price">$49</div><ul><li>Everything in Pro</li><li>Shared library</li><li>Roles and review</li></ul><button>Contact us</button></div>
+  </div>
+</section>

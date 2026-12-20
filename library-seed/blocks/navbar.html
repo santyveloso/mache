@@ -1,0 +1,12 @@
+<!-- mache:library {"name": "Navbar", "width": 1200, "height": 80, "background": "#ffffff"} -->
+<style>
+.lb-nav{display:flex;align-items:center;justify-content:space-between;padding:20px 48px;font-family:var(--font-sans,system-ui);border-bottom:1px solid var(--border,rgba(0,0,0,.08))}
+.lb-nav__logo{font-weight:700;font-size:17px;color:var(--ink,#161614)}
+.lb-nav__links{display:flex;gap:28px;font-size:14px;color:var(--ink-muted,#66655e)}
+.lb-nav__cta{font:500 14px var(--font-sans,system-ui);background:var(--ink,#161614);color:var(--surface,#fff);padding:10px 16px;border-radius:999px;border:0}
+</style>
+<nav class="lb-nav" data-name="Navbar">
+  <div class="lb-nav__logo">Brand</div>
+  <div class="lb-nav__links"><span>Product</span><span>Pricing</span><span>Docs</span><span>Blog</span></div>
+  <button class="lb-nav__cta">Sign up</button>
+</nav>

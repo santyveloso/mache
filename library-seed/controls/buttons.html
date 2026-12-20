@@ -1,0 +1,13 @@
+<!-- mache:library {"name": "Buttons", "width": 420, "height": 120, "background": "#ffffff"} -->
+<style>
+.lb-btns{display:flex;gap:12px;align-items:center;padding:32px;font-family:var(--font-sans,system-ui)}
+.lb-btn{font:500 14px/1 var(--font-sans,system-ui);padding:12px 18px;border-radius:999px;border:1px solid transparent;cursor:pointer}
+.lb-btn--primary{background:var(--ink,#161614);color:var(--surface,#fff)}
+.lb-btn--accent{background:var(--accent,#d94e28);color:#fff}
+.lb-btn--ghost{background:transparent;color:var(--ink,#161614);border-color:var(--border,rgba(0,0,0,.12))}
+</style>
+<div class="lb-btns" data-name="Buttons">
+  <button class="lb-btn lb-btn--primary">Get started</button>
+  <button class="lb-btn lb-btn--accent">Try it free</button>
+  <button class="lb-btn lb-btn--ghost">Learn more</button>
+</div>

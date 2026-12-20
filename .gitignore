@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-server/
+.DS_Store
+*.log
+**/.mache-ai.json
+**/.mache-perf.jsonl
+.backups/
+.claude/settings.local.json
+
+workspace/

@@ -1,0 +1,12 @@
+<!-- mache:library {"name": "Text field", "width": 380, "height": 150, "background": "#ffffff"} -->
+<style>
+.lb-field{display:flex;flex-direction:column;gap:8px;padding:28px;font-family:var(--font-sans,system-ui)}
+.lb-field label{font-size:13px;font-weight:500;color:var(--ink,#161614)}
+.lb-field input{font:15px var(--font-sans,system-ui);padding:12px 14px;border-radius:var(--radius-md,12px);border:1px solid var(--border,rgba(0,0,0,.12));background:var(--surface,#fff);color:var(--ink,#161614);outline:none}
+.lb-field small{font-size:12px;color:var(--ink-muted,#66655e)}
+</style>
+<div class="lb-field" data-name="Text field">
+  <label for="lb-email">Email</label>
+  <input id="lb-email" type="email" placeholder="you@company.com">
+  <small>We never share your email.</small>
+</div>

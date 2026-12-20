@@ -1,0 +1,23 @@
+<!-- mache:library {"name": "Landing hero", "width": 1280, "height": 760, "background": "#ffffff"} -->
+<style>
+.lb-land{min-height:760px;font-family:var(--font-sans,system-ui);color:var(--ink,#161614);background:radial-gradient(80% 60% at 80% 0%,var(--accent-soft,#fdece6),transparent 70%),var(--surface,#fff)}
+.lb-land__nav{display:flex;justify-content:space-between;align-items:center;padding:24px 56px;font-size:14px}
+.lb-land__nav b{font-size:17px}
+.lb-land__nav span{color:var(--ink-muted,#66655e);margin-left:28px}
+.lb-land__hero{padding:110px 56px 0;max-width:900px}
+.lb-land__tag{display:inline-block;font-size:13px;padding:6px 12px;border-radius:999px;background:var(--accent-soft,#fdece6);color:var(--accent,#d94e28)}
+.lb-land h1{font-size:68px;line-height:1.02;letter-spacing:-.035em;margin:22px 0}
+.lb-land p{font-size:19px;line-height:1.5;color:var(--ink-muted,#66655e);max-width:620px;margin:0 0 32px}
+.lb-land__ctas{display:flex;gap:12px}
+.lb-land__ctas button{font:500 15px var(--font-sans,system-ui);padding:14px 22px;border-radius:999px;border:1px solid var(--border,rgba(0,0,0,.12));background:transparent;color:var(--ink,#161614)}
+.lb-land__ctas button:first-child{background:var(--ink,#161614);color:var(--surface,#fff);border-color:transparent}
+</style>
+<div class="lb-land" data-name="Landing hero">
+  <div class="lb-land__nav"><b>Brand</b><div><span>Product</span><span>Pricing</span><span>Docs</span></div></div>
+  <div class="lb-land__hero">
+    <span class="lb-land__tag">New · v2 is here</span>
+    <h1>Build the page. Ship it today.</h1>
+    <p>A fast canvas for real HTML screens. Describe it, tweak it, export it.</p>
+    <div class="lb-land__ctas"><button>Start building</button><button>Watch demo</button></div>
+  </div>
+</div>

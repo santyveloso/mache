@@ -1,0 +1,59 @@
+{
+  "name": "mache",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first, Git-friendly open-source design canvas for humans and AI agents. Built on real HTML/CSS and MCP.",
+  "license": "MIT",
+  "bin": {
+    "mache": "bin/mache.js"
+  },
+  "files": [
+    "bin",
+    "cc-mod",
+    "dist",
+    "dist-server",
+    "library-seed"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,green \"vite\" \"tsx watch server/index.ts\"",
+    "dev:web": "vite",
+    "dev:server": "tsx watch server/index.ts",
+    "build": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "start": "NODE_ENV=production node dist-server/server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@paper-design/shaders": "^0.0.84",
+    "@paper-design/shaders-react": "^0.0.84",
+    "chokidar": "^4.0.3",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "motion": "^15.0.3",
+    "playwright-core": "^1.66.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.2",
+    "zod": "^3.25.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.5.0",
+    "concurrently": "^9.1.2",
+    "happy-dom": "^21.0.4",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^5.1.2"
+  }
+}
